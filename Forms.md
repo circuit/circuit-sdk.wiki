@@ -1,6 +1,6 @@
-The forms feature allows sending interactive forms as part of a regular text message. When a user submits the form, an event is raised containing the submitter and the form data.
+The forms feature allows sending interactive forms as part of a regular text message. When a user submits the form, the `formSubmission` event is raised containing the form data.
 
-TODO: Add images or gif
+<kbd><img src="https://raw.githubusercontent.com/circuit/circuit-sdk/master/docs/wiki-images/forms1.png" width="320px"></kbd>
 
 ## JS SDK 
 
