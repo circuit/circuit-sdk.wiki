@@ -1,6 +1,6 @@
 The forms feature allows sending interactive forms as part of a regular text message. When a user submits the form, the `formSubmission` event is raised containing the form data.
 
-<kbd><img src="https://raw.githubusercontent.com/circuit/circuit-sdk/master/docs/wiki-images/forms1.png" width="320px"></kbd>
+<kbd><img src="https://raw.githubusercontent.com/circuit/circuit-sdk/master/docs/wiki-images/forms1.png" width="400px"></kbd>
 
 # JS SDK
 
