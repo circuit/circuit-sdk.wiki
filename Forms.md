@@ -248,17 +248,90 @@ Example:
 Renders a single button, or a button set.
 Clicking any button triggers a form submission.
 
-A button set may be used for a voting form as alternative for radio buttons and a submit button.
+A button set may be used for a voting form instead of radio buttons with a submit button.
 
 Additional attributes:
+* `text`: Button text
+* [`action`]: Action for a single button. Suported actions are:
+  * `submit`: submits a form (default)
+  * `reset`: resets a form to its initial state
+  * `submit_reset`: submits a form and then resets form to initial state
+* [`notification`]: Notification message shown to user when performing an action (clicking a button)
+* [`options`]: Array of `FormOption`s. Each option defines a button.
+  * `text`: Button text
+  * `value`: Button value. Used to identify which button has been clicked.
+
 
 Example:
 ```javascript
+// Single button with text 'Send' default action of 'submit'
+{
+  type: 'BUTTON',
+  text: 'Send'
+}
 
+// Submit and reset buttons
+{
+  type: 'BUTTON',
+  options: [{
+    text: 'Submit',
+    action: 'submit',
+    notification: 'Form submitted successfully'
+  }, {
+    text: 'Cancel',
+    action: 'reset'
+  }]
+}
+
+// Multiple buttons used for voting (i.e. not other form controls)
+{
+  type: 'BUTTON',
+  name: 'fruit',
+  options: [{
+    text: 'Apple',
+    value: '1'
+  }, {
+    text: 'Banana asd asd asd asdsa das asd',
+    value: '2'
+  }, {
+    text: "Strawberry",
+    value: '3'
+  }]
+}
 ```
 
 
-Text may contain Circuit text formatting such as bold, italic or even a link.
+### `LABEL` control
+Renders a text label. Text may contain Circuit text formatting such as bold, italic or even a link.
+
+'Thank you ...' text in image above is a label.
+
+Label controls don't contain a value, so the `name` attribute is not applicable. So the only attributes are the `type` and `text`.
+
+Additional attributes:
+* `text`: Label text
+
+Example:
+```javascript
+{
+  type: 'LABEL',
+  text: '<b>Total</b>: Apple (0) - Banana (3) - Strawberry (1)'
+}
+```
+
+
+### `SPACER` control
+Adds extra space between controls. May be used for grouping of controls.
+
+Spacer controls don't contain any attributes other than the type itself.
+
+Example:
+```javascript
+{
+  type: 'SPACER'
+}
+```
+
 
 # REST API ([swagger](https://circuitsandbox.net/rest/v2/swagger/ui/index.html))
 The REST API also supports sending forms and register webhooks for form submissions.
