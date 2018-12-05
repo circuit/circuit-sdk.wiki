@@ -1,3 +1,3 @@
 We are just starting to add wiki pages...
 
-First one is the new forms feature. See link on the right.
+First one is the new forms feature. See link in the sidebar on the right.
