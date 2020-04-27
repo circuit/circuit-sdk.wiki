@@ -58,7 +58,7 @@ Only buttons trigger a form submission.
     itemId: item.itemId,
     content: 'Have a nice day.',
     form: {
-      id: 'myform1234',
+      id: 'myform1234'
     }];
   });
 ```
@@ -203,10 +203,10 @@ Examples:
     defaultValue: 'true' // optional
   }, {
     text: 'Charles Leclerc',
-    value: 'lec',
+    value: 'lec'
   }, {
     text: 'Ayrton Senna',
-    value: 'sen',
+    value: 'sen'
   }]
 }
 ```
@@ -232,10 +232,10 @@ Example:
   defaultValue: 'spa', // optional
   options: [{
     text: 'Spa',
-    value: 'spa',
+    value: 'spa'
   }, {
     text: 'Monaco',
-    value: 'monaco',
+    value: 'monaco'
   }, {
     text: 'Melbourne',
     value: 'australia',
